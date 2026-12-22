@@ -1,6 +1,16 @@
 # SEO Text Factors — Writing & Auditing for Google and Yandex
 
+[![Install via skills.sh](https://img.shields.io/badge/skills.sh-Install-171717)](https://skills.sh/bogzak/seo-text-factors/seo-text-factors)
+
 **Write, localize and audit SEO content for Google and Yandex with your AI agent.** Turn a brief, a draft or a product feed into copy you can publish or a prioritized list of edits you can verify.
+
+Run this command from your project directory with Node.js 22.20 or later.
+
+```sh
+npx skills add bogzak/seo-text-factors
+```
+
+The [skills CLI](https://github.com/vercel-labs/skills) installs the skill in the current project by default. For a personal installation across projects, add `--global`.
 
 [Download the skill ZIP](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) · [Get the single Markdown file](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) · [Install](#download-and-install) · [Automatic activation](#automatic-activation) · [Try it](#try-it) · [Research](#research-behind-the-skill) · [MIT license](LICENSE)
 
@@ -49,13 +59,25 @@ The package follows the [Agent Skills specification](https://agentskills.io/spec
 
 ## Download and install
 
-### 1. Get the right file
+### Install with the skills CLI
+
+Use the command at the top of this page, or specify the agents you want. For example, this command installs the skill for both Codex and Claude Code in the current project.
+
+```sh
+npx skills add bogzak/seo-text-factors --agent codex --agent claude-code
+```
+
+Run `npx skills list` to check a project installation or `npx skills list --global` to check a personal installation. Look for `seo-text-factors` from `bogzak/seo-text-factors`. You can then [test the skill](#verify-and-update).
+
+### Download without the CLI
+
+Check that the [release](https://github.com/bogzak/seo-text-factors/releases) comes from `bogzak/seo-text-factors`. You can [review the instructions and reference files](#explore-the-package) before installing.
 
 - Download [seo-text-factors.zip](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) from the [latest release](https://github.com/bogzak/seo-text-factors/releases/latest). For Claude on the web, keep the ZIP intact.
 - If you downloaded the whole repository using **Code → Download ZIP**, extract it and locate the folder containing `SKILL.md` and `references/`. Use that folder, named `seo-text-factors`. Ignore extra repository wrappers such as a branch name. For upload, compress just the skill folder so the ZIP opens to `seo-text-factors/SKILL.md`.
 - If your chat only accepts individual documents, download [seo-text-factors.md](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) or follow [manual use](#manual-use) below.
 
-### 2. Choose one installation method
+### Install from the ZIP
 
 **Local agents.** Extract the ZIP and copy the whole `seo-text-factors` folder into one of the directories below. Use the personal column for all your projects, or the project column for just one repository. Create missing parent folders. Keep `references/` and `examples/` beside `SKILL.md`. One shared installation is enough for tools using the same parent.
 
@@ -79,7 +101,7 @@ The package follows the [Agent Skills specification](https://agentskills.io/spec
 
 If your assistant cannot load skills automatically, attach the standalone `seo-text-factors.md` document to the conversation and ask it to follow the included instructions. Alternatively, supply [SKILL.md](SKILL.md), [core rules](references/core-factors.md) and the selected [Google](references/google.md) or [Yandex](references/yandex.md) module. For an audit, include [impact assessment](references/impact-assessment.md). Add [language checks](references/language-specifics.md) for localized work. If attachments are unavailable, paste the relevant sections. This provides context for the current conversation only.
 
-### 3. Verify and update
+### Verify and update
 
 Start a fresh session if the host has not refreshed its skills. Select the skill using the method above and try this small test.
 
@@ -87,7 +109,11 @@ Start a fresh session if the host has not refreshed its skills. Select the skill
 
 Expect a correction that preserves “up to” and limits the claim to reading. The report should discuss only Google and should not claim to have checked live results. If the skill is missing, verify the folder depth, the exact uppercase filename `SKILL.md` and that the host allows custom skills. If the agent cannot find the ratings, check that `references/` was copied too.
 
-For updates, save any personal changes outside the discovery directory before replacing the installed folder. Avoid keeping multiple installed copies with the same name. To uninstall, remove only that skill folder or disable the uploaded skill in the host.
+- **Project installation.** Run `npx skills update seo-text-factors --project` to update the skill or `npx skills remove seo-text-factors` to remove it from this project.
+- **Personal installation.** Run `npx skills update seo-text-factors --global` to update the skill or `npx skills remove seo-text-factors --global` to remove it.
+- **Manual installation.** Save any personal changes elsewhere before replacing the installed folder. To uninstall, remove that folder or disable the uploaded skill in the host.
+
+Avoid installing both a personal copy and a project copy for the same agent.
 
 ## Automatic activation
 
@@ -106,7 +132,7 @@ The skill covers the content part of a broader SEO task. Requests limited to tec
 <details>
 <summary>How Codex CLI and Claude Code choose skills</summary>
 
-- [Codex CLI](https://learn.chatgpt.com/docs/build-skills) can match a task to a skill by name. Starting with version 0.176.0, the initial list omits descriptions by default. To include descriptions for all skills, set `omit_skill_descriptions = false` under `[features]` in `~/.codex/config.toml` and restart Codex. This optional setting uses more context.
+- [Codex CLI](https://learn.chatgpt.com/docs/build-skills) can match a task to a skill by name. Starting with version 0.176.0, the initial list omits descriptions by default. The optional `omit_skill_descriptions = false` setting includes descriptions for all skills and uses more context. You can request `$seo-text-factors` by name with the default settings.
 - [Claude Code](https://code.claude.com/docs/en/skills) uses the description in `SKILL.md` to decide when to load the skill. If the command is missing, check the installation directory and whether skills are enabled for the session.
 
 </details>

@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/bogzak/seo-text-factors/releases/tag/v1.0.4) — 2026-12-22
+
+- Added a one-command install and a link to the [skills.sh listing](https://skills.sh/bogzak/seo-text-factors/seo-text-factors).
+- Documented how to install the skill for Codex and Claude Code in one project, verify the source and update or remove the skill.
+
+The skill instructions, examples and standalone Markdown file are unchanged.
+
 ## [1.0.3](https://github.com/bogzak/seo-text-factors/releases/tag/v1.0.3) — 2026-12-22
 
 - Clarified when agents should select the skill for SEO writing, content briefs, localization and on-page content audits.
