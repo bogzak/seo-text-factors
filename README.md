@@ -2,7 +2,7 @@
 
 **Write, localize and audit SEO content for Google and Yandex with your AI agent.** Turn a brief, a draft or a product feed into copy you can publish or a prioritized list of edits you can verify.
 
-[Download the skill ZIP](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) · [Get the single Markdown file](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) · [Install](#download-and-install) · [Try it](#try-it) · [Research](#research-behind-the-skill) · [MIT license](LICENSE)
+[Download the skill ZIP](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) · [Get the single Markdown file](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) · [Install](#download-and-install) · [Automatic activation](#automatic-activation) · [Try it](#try-it) · [Research](#research-behind-the-skill) · [MIT license](LICENSE)
 
 A shopper searches for a replacement filter by model number. If the page calls it “our standard filter,” adding the verified code can make the right product identifiable. If the code is already clear, repeating it five more times offers little reason to expect a ranking gain. **The starting problem determines the priority.**
 
@@ -88,6 +88,28 @@ Start a fresh session if the host has not refreshed its skills. Select the skill
 Expect a correction that preserves “up to” and limits the claim to reading. The report should discuss only Google and should not claim to have checked live results. If the skill is missing, verify the folder depth, the exact uppercase filename `SKILL.md` and that the host allows custom skills. If the agent cannot find the ratings, check that `references/` was copied too.
 
 For updates, save any personal changes outside the discovery directory before replacing the installed folder. Avoid keeping multiple installed copies with the same name. To uninstall, remove only that skill folder or disable the uploaded skill in the host.
+
+## Automatic activation
+
+Once installed, the skill can be selected automatically by agents that support skill discovery. Describe the search goal in your own language. You can mention the page type, target query, search engine or the decision you need help with. No fixed trigger phrase is required.
+
+> Turn these keywords into a short content brief for a UK service page.
+
+> Audit this product description for Google Search. Which edit would most improve its relevance to the target query?
+
+> Write a title and an opening paragraph for a category page targeting “washing machines up to 45 cm deep”.
+
+The skill covers the content part of a broader SEO task. Requests limited to technical diagnostics, backlink checks, keyword volumes or proofreading fall outside its scope.
+
+**To request it directly**, start the prompt with `$seo-text-factors` in Codex CLI or `/seo-text-factors` in Claude Code. Automatic selection varies by agent, settings and other installed skills. Attaching the standalone Markdown file only supplies instructions for that conversation.
+
+<details>
+<summary>How Codex CLI and Claude Code choose skills</summary>
+
+- [Codex CLI](https://learn.chatgpt.com/docs/build-skills) can match a task to a skill by name. Starting with version 0.176.0, the initial list omits descriptions by default. To include descriptions for all skills, set `omit_skill_descriptions = false` under `[features]` in `~/.codex/config.toml` and restart Codex. This optional setting uses more context.
+- [Claude Code](https://code.claude.com/docs/en/skills) uses the description in `SKILL.md` to decide when to load the skill. If the command is missing, check the installation directory and whether skills are enabled for the session.
+
+</details>
 
 ## Try it
 

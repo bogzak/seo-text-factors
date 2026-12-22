@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/bogzak/seo-text-factors/releases/tag/v1.0.3) — 2026-12-22
+
+- Clarified when agents should select the skill for SEO writing, content briefs, localization and on-page content audits.
+- Distinguished content work from requests limited to technical diagnostics, keyword metrics or proofreading.
+- Added automatic activation examples and instructions for requesting the skill by name in Codex CLI and Claude Code.
+
+The command, editorial rules and impact estimates are unchanged.
+
 ## [1.0.2](https://github.com/bogzak/seo-text-factors/releases/tag/v1.0.2) — 2026-12-22
 
 - Mapped 17 research topics to editorial checks and documented the search systems and evidence behind them.

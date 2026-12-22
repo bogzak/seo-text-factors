@@ -1,12 +1,18 @@
 ---
 name: seo-text-factors
 license: MIT
-description: Create SEO content briefs, write or localize copy, and audit pages for Google, Yandex or both. Use for articles, tutorials, reviews, category pages, product pages and service pages, including multilingual projects. Prioritize edits by reader risk, query relevance, page quality and likely ranking impact for each selected engine.
+description: Write and optimize SEO copy for Google and Yandex, even just a product title or meta description. Use for on-page SEO audits, localization, search intent and content briefs based on keyword research. Skip technical audits, keyword metrics or proofreading alone.
 ---
 
 # SEO Text Factors — Writing & Auditing for Google and Yandex
 
 Identify the page type, audience, search intent and task the reader needs to complete. Follow the language settings below even when the instructions are in English.
+
+## When to use this skill
+
+Apply these checks when the task involves writing or improving page content for organic search. A request can express that goal through target queries, search intent, a search engine or a content brief in any language. For example, “Why does this page miss the intent of the query?” and “Turn these keywords into an article outline” both qualify.
+
+For a mixed request, apply this skill to the content decisions. Keep technical site diagnostics, backlink analysis and live keyword metrics separate. Generic writing, translation or proofreading alone does not establish an SEO goal.
 
 ## Work with the available context
 
