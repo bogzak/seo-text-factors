@@ -1,4 +1,4 @@
-# SEO Text Factors
+# SEO Text Factors — Writing & Auditing for Google and Yandex
 
 **Write, localize and audit SEO content for Google and Yandex with your AI agent.** Turn a brief, a draft or a product feed into copy you can publish or a prioritized list of edits you can verify.
 
@@ -69,7 +69,7 @@ The package follows the [Agent Skills specification](https://agentskills.io/spec
 - **Linux.** Extract the ZIP with your archive manager. Open your home folder and show hidden files to find dot-prefixed directories.
 - **Check the path.** A personal Claude Code install should contain `~/.claude/skills/seo-text-factors/SKILL.md`. If the folder name occurs twice in the path, move the inner folder up one level.
 
-**Claude on the web.** Where custom skills are enabled, open [Plugins](https://claude.ai/plugins), select **Add → Upload plugin** and choose the intact skill ZIP. In the older layout use **Customize → Skills → + → Create skill → Upload a skill**. Verify that the skill is enabled. Ask for it by name in a new chat. [Claude upload instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+**Claude on the web.** Sign in to Claude. If your workspace allows custom skills, open **Plugins** in the sidebar, select **Add → Upload plugin** and choose the intact skill ZIP. In the older layout use **Customize → Skills → + → Create skill → Upload a skill**. Verify that the skill is enabled. Ask for it by name in a new chat. [Claude upload instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
 
 **Other Agent Skills clients.** Use the host's documented folder or ZIP importer. Keep the name and relative layout. Discovery, available commands and support for attachments vary by client.
 

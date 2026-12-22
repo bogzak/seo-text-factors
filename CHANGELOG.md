@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/bogzak/seo-text-factors/releases/tag/v1.0.1) — 2026-12-22
+
+- Restored the full title in the README and skill instructions to match the standalone edition.
+- Clarified how to reach the skill upload screen in Claude on the web.
+
+The command, editorial rules and impact estimates are unchanged.
+
 ## [1.0.0](https://github.com/bogzak/seo-text-factors/releases/tag/v1.0.0) — 2026-12-22
 
 Initial public release.

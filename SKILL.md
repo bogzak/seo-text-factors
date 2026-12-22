@@ -4,7 +4,7 @@ license: MIT
 description: Write, localize, brief or audit SEO content for Google, Yandex or both. Use for articles, tutorials, reviews, categories, product and service pages, including multilingual projects. Prioritize edits by reader risk, query relevance, page quality and likely ranking impact for each selected engine.
 ---
 
-# SEO Text Factors
+# SEO Text Factors — Writing & Auditing for Google and Yandex
 
 Start with the task the reader must complete. Keep the language of these instructions independent of the language of the work.
 
