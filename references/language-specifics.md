@@ -1,0 +1,29 @@
+# Language and market checks
+
+[Choose the scope](../SKILL.md#choose-the-scope) before applying language conventions. Use the same evidence standard in every language. A variant of a word is worth adding when it helps the reader distinguish something.
+
+## Preserve intent across languages
+
+1. Write down what the reader calls the problem and how they will recognize the solution. Prefer actual local queries, support messages or product labels. Record translated keyword lists as hypotheses until verified in the target market.
+2. Compare the shortest pair of queries that would require different answers. Check the actor, direction, negation, version, unit, threshold and time. Translate the distinction into natural local phrasing. Test the resulting instructions against the target interface or product documentation.
+3. Preserve identifiers, brand spelling, quoted UI labels and version strings. Explain an unfamiliar local alias once when it helps. Never normalize a model number into a different product.
+4. Verify the market independently. Check currency, tax treatment when material, units, date conventions, local time, availability, service area, delivery and support channels. A literal translation cannot confirm those facts. Keep the original value alongside a conversion if precision affects eligibility.
+5. For multiple locales, check whether a change affects only wording or the actual offer. If two versions cover different regions, state the relevant terms on each. Do not assume a translated page competes with the original merely because the subject is identical.
+
+## English
+
+- Choose a consistent variety when the market is known. A UK query for “torch batteries” may correspond to “flashlight batteries” in a US shop. Confirm the sense in context. A list of variants in every heading rarely helps.
+- Preserve the direction of compounds and prepositions. “USB-C to HDMI” and “HDMI to USB-C” can require different products. Identify the source device and the display.
+- Attach modifiers to the correct object. “Free returns on unopened items” and “free returns on all items” describe different policies. Keep the exception near the promise.
+- Avoid ambiguous numeric dates across markets. Use a written month if needed. Do not infer dollars, miles or US legal terms from English alone.
+
+## Russian
+
+- Use natural agreement, case and word order. A query like «ремонт стиральных машин Москва» can become «Ремонт стиральных машин в Москве» if the service is available there. There is no reason to force every case form into the copy.
+- Check direction and negation after translation. «Перенос из облака» and «перенос в облако» reverse the operation. «Без прав администратора» changes the permitted steps.
+- Keep thresholds and measurement conditions unambiguous. «До 45 см включительно» includes the boundary. «Меньше 45 см» excludes it. In prose, «0,7 л» can be natural while a model marked «R0.7» should retain its exact punctuation.
+- Respect the actual alphabet in identifiers. Latin C and Cyrillic С may look alike. Use the manufacturer's spelling and keep useful customer aliases separate.
+
+## Hand-off
+
+For an English report about a Russian page, state the rationale in English and give the replacement in Russian. Reverse the languages when the brief calls for it. If the user asks for both versions, label the deliverables and check that each makes only the promises its market supports.

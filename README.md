@@ -1,0 +1,119 @@
+# SEO Text Factors
+
+**Write, localize and audit SEO content for Google and Yandex with your AI agent.** Turn a brief, a draft or a product feed into copy you can publish or a prioritized list of edits you can verify.
+
+[Download the skill ZIP](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) · [Get the single Markdown file](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) · [Install](#download-and-install) · [Try it](#try-it) · [MIT license](LICENSE)
+
+A shopper searches for a replacement filter by model number. If the page calls it “our standard filter,” adding the verified code can make the right product identifiable. If the code is already clear, repeating it five more times offers little reason to expect a ranking gain. **The starting problem determines the priority.**
+
+SEO Text Factors gives your agent **30 editorial rules** and **49 assessment cases**. Each case includes separate Google and Yandex estimates, confidence levels and links to the evidence behind the recommendation. Use one engine or compare both.
+
+## What you get
+
+| Your task | What the agent delivers |
+|---|---|
+| Plan a page | A brief that groups queries by the answer they need, identifies missing evidence and gives the writer a way to check each requirement |
+| Write or revise copy | Titles, headings and finished text grounded in your facts, with essential conditions next to the claims they qualify |
+| Audit a draft | The most consequential issues first, with the affected passage, the risk to readers, a suggested rewrite and an acceptance check |
+| Review a catalog | A check of the actual selection, filters, variants and delivery promises, including problems a paragraph cannot fix |
+| Localize for a market | Natural wording, local units, product identifiers and real service boundaries. The report and the replacement copy can use different languages |
+| Evaluate a proposed SEO edit | A comparison of query relevance, page quality and potential ranking impact, with uncertainty made explicit |
+
+Use it for articles, tutorials, editorial reviews, category pages, product listings and service pages. See worked examples in [English](examples/english.md) and [Russian](examples/russian.md).
+
+## How prioritization works
+
+A category promises washing machines up to 45 cm deep. Six models qualify, but all six appear below fourteen deeper machines. **Show the six matches first.** Put deeper alternatives in a separate section. Check that the filter includes a machine exactly 45 cm deep and excludes one measuring 45.1 cm.
+
+| What changes | Assessment for this example |
+|---|---|
+| Reader risk before the fix | 2 out of 3. Finding a suitable product is difficult. |
+| Query fit | High improvement. The selection directly answers the depth constraint. |
+| Page quality | Medium improvement. The right products were already available. |
+| Google position | Possible improvement, medium potential, low confidence. Ordering is an inference from [general guidance on helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). |
+| Yandex position | Possible improvement, high potential, medium confidence. [Yandex describes this selection problem directly](https://yandex.ru/support/webmaster/ru/epos). |
+
+The [assessment guide](references/impact-assessment.md) distinguishes **unknown impact** from **no expected change**. It also separates organic position from indexing, snippets, AI citations and clicks. Correcting a false promise can improve a page even when it loses traffic from unsuitable searches.
+
+## Research behind the skill
+
+The research screened **2,929 patent publications**, **605 official guidance documents** and **418 court PDF files** across 17 topics. Targeted review included 166 passages from 50 guidance documents and 58 claims from 42 patent publications. Those figures describe the research process. They are not counts of confirmed ranking factors.
+
+The [evidence guide](references/research-sources.md) explains what each source can support. Publisher documentation informs practical recommendations. Court records and patents help frame questions about search behavior. A patent alone cannot establish that a search engine uses a technique today. The estimates are editorial judgments, and no ranking gains are guaranteed.
+
+## Works with your agent
+
+The package follows the [Agent Skills specification](https://agentskills.io/specification). Use it with Codex, Claude Code or another compatible client. For a chat that accepts documents, attach the standalone Markdown edition. The skill needs no build step, separate API key or research database to review a supplied draft. Live checks depend on the agent's access to the page and performance data.
+
+## Download and install
+
+### 1. Get the right file
+
+- Download [seo-text-factors.zip](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) from the [latest release](https://github.com/bogzak/seo-text-factors/releases/latest). For Claude on the web, keep the ZIP intact.
+- If you downloaded a whole repository using **Code → Download ZIP**, extract it and locate the folder containing `SKILL.md` and `references/`. Use that folder, named `seo-text-factors`. Ignore extra repository wrappers such as a branch name. For upload, compress just the skill folder so the ZIP opens to `seo-text-factors/SKILL.md`.
+- If your chat only accepts individual documents, download [seo-text-factors.md](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) or follow [manual use](#manual-use) below.
+
+### 2. Choose one installation method
+
+**Local agents.** Extract the ZIP and copy the whole `seo-text-factors` folder into one parent directory from the table. Use the personal column for all your projects, or the project column for just one repository. Create missing parent folders. Keep `references/` and `examples/` beside `SKILL.md`. One shared installation is enough for tools using the same parent.
+
+| Agent | Personal parent | Project parent | How to start |
+|---|---|---|---|
+| [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/` | `.agents/skills/` | Type `$seo-text-factors` followed by the task |
+| [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `.claude/skills/` | Type `/seo-text-factors` followed by the task |
+| [Gemini CLI](https://geminicli.com/docs/cli/skills/) | `~/.agents/skills/` | `.agents/skills/` | Ask to use `seo-text-factors` by name |
+| [GitHub Copilot](https://docs.github.com/en/copilot/concepts/customizations/agent-skills) | `~/.agents/skills/` | `.github/skills/` | Ask to use the skill in a supported agent session |
+
+- **Windows.** In File Explorer, right-click the ZIP and choose **Extract All**. Type `%USERPROFILE%` in the address bar for your home folder. For example, the personal Codex entry file should be `%USERPROFILE%\.agents\skills\seo-text-factors\SKILL.md`. For WSL or a remote workspace, install in the filesystem where the agent runs.
+- **macOS.** Open the ZIP in Finder. Use **Go → Go to Folder** to open the parent path. A leading `~` means your home folder.
+- **Linux.** Extract the ZIP with your archive manager. Open your home folder and show hidden files to find dot-prefixed directories.
+- **Check the path.** A personal Claude Code install should contain `~/.claude/skills/seo-text-factors/SKILL.md`. If the folder name occurs twice in the path, move the inner folder up one level.
+
+**Claude on the web.** Where custom skills are enabled, open [Plugins](https://claude.ai/plugins), select **Add → Upload plugin** and choose the intact skill ZIP. In the older layout use **Customize → Skills → + → Create skill → Upload a skill**. Verify that the skill is enabled. Ask for it by name in a new chat. [Claude upload instructions](https://support.claude.com/en/articles/12512180-use-skills-in-claude)
+
+**Other Agent Skills clients.** Use the host's documented folder or ZIP importer. Keep the name and relative layout. Discovery, available commands and support for attachments vary by client.
+
+### Manual use
+
+If your assistant lacks skill discovery, attach the standalone `seo-text-factors.md` document to the conversation and ask it to follow the included instructions. Alternatively, supply [SKILL.md](SKILL.md), [core rules](references/core-factors.md) and the selected [Google](references/google.md) or [Yandex](references/yandex.md) module. For an audit, include [impact assessment](references/impact-assessment.md). Add [language checks](references/language-specifics.md) for localized work. If attachments are unavailable, paste the relevant sections. This provides context for the current conversation only.
+
+### 3. Verify and update
+
+Start a fresh session if the host has not refreshed its skills. Select the skill using the method above and try this small test.
+
+> Audit this draft for Google only. The heading says “Eight hours of video calls.” The manual guarantees no such duration and only states “up to eight hours of reading.” Give the top fix and its priority.
+
+Expect a correction that preserves “up to” and limits the claim to reading. The report should discuss only Google and should not claim to have checked live results. If the skill is missing, verify the folder depth, the exact uppercase filename `SKILL.md` and that the host allows custom skills. If the agent cannot find the ratings, check that `references/` was copied too.
+
+For updates, save any personal changes outside the discovery directory before replacing the installed folder. Avoid leftover copies with the same name. To uninstall, remove only that skill folder or disable the uploaded skill in the host.
+
+## Try it
+
+Select the skill in your agent, then use an ordinary prompt with a brief, draft or page the agent can inspect. Supply the target audience and any verified product or service facts.
+
+> Audit the attached UK buying guide for Google. Prioritize the three changes most likely to prevent a wrong purchase. Show the replacement copy and one acceptance check per change.
+
+> Write a Russian service page for Dubai. Target Google only. Use the attached rate card. Deliver just the Russian copy.
+
+> Review a Russian category for Moscow. Explain your recommendations in English, give replacement headings in Russian and estimate the impact separately for Google and Yandex.
+
+For **copy only**, the skill keeps its assessment out of the publishable text. For a **brief**, it connects each requirement to an answer, evidence and acceptance check. For an **audit**, it explains the defect and suggests a concrete fix.
+
+## Language and search engines
+
+Explicit instructions take priority. Next come the project's established channels. Otherwise, English content defaults to Google. Russian content defaults to both engines for Russia or an unspecified market, and Google for a known market outside Russia. Other languages default to Google. These are configurable choices for the task, with no assumption that language establishes a country.
+
+By default, the report follows the language of the conversation. Page copy and replacements follow the target content language. [Language and market examples](references/language-specifics.md) cover English and Russian.
+
+## Explore the package
+
+- [SKILL.md](SKILL.md) selects languages, markets, engines and output.
+- [Editorial rules](references/core-factors.md) cover the reader's task, terminology, evidence, page formats and delivery.
+- [Google](references/google.md) and [Yandex](references/yandex.md) each explain the 49 cases and link to their own sources. Use the case number to compare them.
+- [Research sources](references/research-sources.md) distinguish publisher guidance, assessor instructions, court records, patent examples and editorial interpretation.
+
+## License
+
+[MIT](LICENSE) © 2026 bogzak. The license covers the original skill materials. Linked third-party publications retain their own terms.
+
+This project is independent of Google, Yandex and the agent platforms listed above.
