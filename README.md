@@ -2,7 +2,7 @@
 
 **Write, localize and audit SEO content for Google and Yandex with your AI agent.** Turn a brief, a draft or a product feed into copy you can publish or a prioritized list of edits you can verify.
 
-[Download the skill ZIP](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) · [Get the single Markdown file](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) · [Install](#download-and-install) · [Try it](#try-it) · [MIT license](LICENSE)
+[Download the skill ZIP](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) · [Get the single Markdown file](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) · [Install](#download-and-install) · [Try it](#try-it) · [Research](#research-behind-the-skill) · [MIT license](LICENSE)
 
 A shopper searches for a replacement filter by model number. If the page calls it “our standard filter,” adding the verified code can make the right product identifiable. If the code is already clear, repeating it five more times offers little reason to expect a ranking gain. **The starting problem determines the priority.**
 
@@ -37,9 +37,11 @@ The [assessment guide](references/impact-assessment.md) distinguishes **unknown 
 
 ## Research behind the skill
 
-The research screened **2,929 patent publications**, **605 official guidance documents** and **418 court PDF files** across 17 topics. Targeted review included 166 passages from 50 guidance documents and 58 claims from 42 patent publications. Those figures describe the research process. They are not counts of confirmed ranking factors.
+The research covered **17 topics**, from search intent and exact model numbers to passage relevance, product comparisons and AI-generated content. It drew on documentation about Google’s BERT, RankBrain and passage ranking, historical accounts of Yandex’s Palekh, Korolyov and YATI, and public patent and court records.
 
-The [evidence guide](references/research-sources.md) explains what each source can support. Publisher documentation informs practical recommendations. Court records and patents help frame questions about search behavior. A patent alone cannot establish that a search engine uses a technique today. The estimates are editorial judgments, and no ranking gains are guaranteed.
+[Explore all 17 topics, the search systems reviewed and the rules they informed](references/research-sources.md#research-coverage)
+
+The study screened **2,929 patent publications**, **605 official guidance documents** and **418 court PDFs**. It examined published evidence without testing live algorithms. The impact estimates reflect editorial judgment about specific changes.
 
 ## Works with your agent
 

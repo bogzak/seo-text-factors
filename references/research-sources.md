@@ -2,6 +2,46 @@
 
 Read this when a recommendation is disputed or the user wants its basis. Select evidence for the engine, product, language and outcome at issue. Use the linked public documents, not the number of sources, to justify a claim. A publisher can revise a document. When a conclusion depends on current product behavior, verify the live source and state any limitation.
 
+## Research coverage
+
+The research covered **17 topics**. A full-text search screened the available text of **2,929 patent publications**, **605 official guidance documents** and **418 court PDFs**. Closer review included 166 passages from 50 guidance documents and 58 claims from 42 patent publications.
+
+### Research topics and editorial checks
+
+The numbers refer to the [30 editorial rules](core-factors.md). Use the [49 assessment cases](impact-assessment.md) to judge the priority of a specific edit.
+
+| Research topic | What the agent checks | Rules |
+|---|---|---|
+| 1. Search intent and the user's task | Does a pricing query lead to a price or a way to calculate it? | 1–3, 19, 20 |
+| 2. Exact matches | Can a shopper find the right part by its full model number, including the suffix? | 5, 6 |
+| 3. Term frequency and proximity | Do the terms refer to the same item, or do they just appear close together? | 7, 25, 26 |
+| 4. Meaning and relationships | Does “USB-C to HDMI” still identify the correct direction after a rewrite? | 7, 8 |
+| 5. Conditions and units | Does “up to eight hours” specify the operating mode? | 2, 8, 9 |
+| 6. Page titles and search snippets | If the result promises free delivery, where did that claim come from? | 10, 30 |
+| 7. Passages, questions and answers | Will readers who jump to a section see the exception that changes the answer? | 3, 11 |
+| 8. Lists and tables | Does the heading apply to every row, and are the units clear? | 9, 12 |
+| 9. Access to the main content | Can readers and search crawlers each access the answer on mobile? | 13, 29 |
+| 10. Originality and duplication | Do the services or delivery terms actually differ between city pages? | 4, 17, 27 |
+| 11. Evidence and page quality | Who tested the product, under what conditions and with what result? | 15–17 |
+| 12. Dates and freshness | Is the price valid for the period in the query? | 18 |
+| 13. Spam and unnecessary repetition | Which repetitions help identify a product, and which are keyword stuffing? | 25–27 |
+| 14. Links and images | Can a reader tell where a linked image leads? | 14 |
+| 15. Products, selection and firsthand experience | Do the listed products meet the stated criteria? What supports each recommendation? | 21, 23, 28 |
+| 16. Language and region | Does the business actually serve the area named on the local page? | 22, 24 |
+| 17. AI and automated publishing | Does a generated listing still promise delivery when the product is out of stock? | 27, 30 |
+
+### Search systems, methods and guidance
+
+| Source | Examples reviewed | How the skill uses them |
+|---|---|---|
+| [Google’s ranking systems guide](https://developers.google.com/search/docs/ranking/ranking-systems-guide) | BERT, RankBrain, neural matching, passage ranking, freshness systems and the reviews system | Check meaning in context, time-sensitive facts and the evidence behind editorial reviews. |
+| Yandex’s published accounts of [Palekh and Korolyov](https://www.yandex.com/company/history) and [YATI](https://habr.com/ru/companies/yandex/articles/529658/) | Historical approaches to matching queries with [titles and page content](https://yandex.ru/company/news/2017-0823) | Check whether a paraphrase preserves the reader's intent and constraints. |
+| Google Search court records | [Query-based Salient Terms (QBST)](https://oag.dc.gov/sites/default/files/2024-08/1033%20-%20Redacted%20Opinion.pdf#page=40), [Topicality (T*)](https://www.justice.gov/media/1398871/dl#page=1) and [RankEmbed](https://www.justice.gov/media/1398866/dl#page=2) | Ask which terms a good answer might contain even if the query omits them. Verify exact identifiers for rare queries. |
+| [Patent examples](#selected-patent-examples) and [information retrieval methods](#selected-russian-patent-examples) | [Phrase-based indexing](https://patents.google.com/patent/US7536408B2/en#claims), [information gain](https://patents.google.com/patent/US12326889B2/en#claims), [BM25 and semantic matching](https://patents.google.com/patent/RU2829065C1/ru#claims) | Check what a related phrase explains and what new information helps the reader decide. |
+| Publisher guidance | [Google on E-E-A-T](https://developers.google.com/search/docs/fundamentals/creating-helpful-content), [Yandex on page quality (ЭПОС)](https://yandex.ru/support/webmaster/ru/epos) and [keyword stuffing](https://yandex.com/support/webmaster/en/threat/seo-text) | Verify who did the work, whether readers can complete their task and whether repetition serves a purpose. |
+
+This was a review of published evidence. It did not test live algorithms or measure ranking gains. Patents describe possible techniques, and historical records cannot establish current use.
+
 ## What supports a recommendation
 
 | Evidence | Appropriate use | Limit |
