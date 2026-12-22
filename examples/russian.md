@@ -8,13 +8,13 @@ The examples use fictional facts. The report language, content language, market 
 
 **Example response**
 
-Correct the coverage promise before publication. The existing text invites bookings from districts the service cannot reach. Google is the assumed search engine for this Dubai page.
+Correct the service area before publication. The existing text invites bookings from districts the service cannot reach. I’m assuming Google for this Dubai page.
 
-> Выезд мастера сегодня возможен в районе Dubai Marina. Оставьте заявку до 12:00 по времени Дубая. Диспетчер подтвердит, сможет ли мастер приехать сегодня.
+> Мы выезжаем только в район Dubai Marina. Чтобы вызвать мастера на сегодня, оставьте заявку не позднее 12:00 по времени Дубая и дождитесь подтверждения диспетчера.
 
-Reader risk is 3/3. For searches about same-day visits in Dubai Marina, both query fit and page quality improve substantially. Google ranking potential for those queries is high with medium confidence, based on the importance of eligibility to the task. The effect on citywide queries is unknown. Check that the area, cutoff and confirmation appear before the booking action. [Google on useful answers](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+Risk to readers is 3/3. The correction substantially improves page quality and relevance to searches for same-day visits in Dubai Marina. Because location and timing determine who can book, a substantial rise in Google rankings for those queries is plausible, with medium confidence. The effect on citywide queries is unknown. Check that readers see the service area, booking deadline and confirmation requirement before they book. [Google on useful answers](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
-## Russian category for Russia
+## A Russian-language category page for shoppers in Moscow
 
 **Запрос.** «Оцени подборку для Москвы по запросу “стиральные машины до 45 см включительно”. Из 20 товаров подходят шесть, все внизу. Глубина измерена с учётом дверцы».
 
@@ -27,7 +27,7 @@ Reader risk is 3/3. For searches about same-day visits in Dubai Marina, both que
 - **Google.** Потенциал роста средний, уверенность низкая. Подборка станет полезнее. Влияние одной сортировки на позицию неизвестно. [Рекомендации Google](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 - **Яндекс.** Потенциал роста высокий, уверенность средняя. В справке есть прямой пример с подходящими товарами, до которых приходится долго листать. [ЭПОС](https://yandex.ru/support/webmaster/ru/epos)
 
-## An explicit single-engine request
+## A Google-only audit
 
 **Запрос.** «Только Google. Сервис требует ещё пять повторов “фильтр R22” в карточке российского магазина. Модель и совместимость уже понятны. Насколько это важно?»
 

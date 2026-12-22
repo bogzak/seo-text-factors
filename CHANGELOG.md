@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.2](https://github.com/bogzak/seo-text-factors/releases/tag/v1.0.2) — 2026-12-22
+
+- Mapped 17 research topics to editorial checks and documented the search systems and evidence behind them.
+- Clarified English terminology for search results, editorial reviews, product comparisons, crawler access and spam policies.
+- Restored conditions for applying the estimates, including cases where a snippet can change while the effect on rankings remains unknown.
+- Updated the examples and linked to English Yandex documentation where available.
+
+The skill name, 30 rule numbers and ratings for all 49 scenarios are unchanged.
+
 ## [1.0.1](https://github.com/bogzak/seo-text-factors/releases/tag/v1.0.1) — 2026-12-22
 
 - Restored the full title in the README and skill instructions to match the standalone edition.

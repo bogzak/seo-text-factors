@@ -1,6 +1,6 @@
 # English examples
 
-All names, figures and briefs below are illustrative. Apply the [scope rules](../SKILL.md#choose-the-scope) afresh for each request.
+All names, figures and briefs below are illustrative. Apply the [scope rules](../SKILL.md#choose-the-scope) separately to each request.
 
 ## A pricing brief for a UK service
 
@@ -8,24 +8,24 @@ All names, figures and briefs below are illustrative. Apply the [scope rules](..
 
 **Example response**
 
-The reader should be able to estimate the bill before booking. Use the existing service page if it accepts home visits in Leeds. Confirm the URL in Search Console. Google is the assumed search engine.
+The reader should be able to estimate the bill before booking. I’m assuming Google for this UK page. Use the existing service page if it covers home visits in Leeds. Check which URL appears for the target query in Google Search Console.
 
 | Requirement | Evidence | Acceptance check |
 |---|---|---|
-| Put the callout fee and included time beside the booking action | Supplied rates | The reader can see the first 30 minutes cost £65 before starting a booking |
+| Show the call-out fee and included time next to the booking button | Supplied rates | The reader can see the first 30 minutes cost £65 before starting a booking |
 | Explain the additional rate and exclusions | Supplied rates | A 45-minute visit works out at £80 before parts. Do not invent a rounding rule for shorter increments |
 
-Reader risk is 3/3 because the current answer gives no price. Both query fit and page quality would improve substantially. For this pricing query, a ranking improvement in Google has high potential and medium confidence. The estimate assumes an accessible page and a real booking offer. [Google on useful answers](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+Risk to readers is 3/3 because they cannot estimate the bill. Giving the price would substantially improve both relevance to the query and page quality. A substantial rise in Google rankings for this pricing query is plausible, with medium confidence. The estimate assumes an accessible page and a real booking offer. [Google on useful answers](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
 
-## A procedure with the wrong prerequisite
+## A guide that requires administrator privileges
 
-**Request.** “Audit our guide for ‘export without admin rights’. The first step requires an administrator account. It is an accurate guide to administrator export. We haven't confirmed any other method.”
+**Request.** “Audit our guide for ‘export without admin rights’. The first step requires an administrator account. The steps work for administrators. We haven't confirmed any other method.”
 
 **Example response**
 
-Keep the existing guide clearly scoped to administrators. Check whether a standard account can export. If it can, document the verified route. Otherwise explain the restriction and the path to request access. Do not title the existing procedure “without admin rights.”
+Keep the existing guide for administrators. Check whether a standard account can export the data. If it can, link to an existing guide or document the verified steps. If it cannot, explain the restriction and how to request access. Until you know, avoid promising an export “without admin rights.”
 
-Reader risk is 3/3. A verified non-admin route would substantially improve query fit. Retargeting the accurate administrator guide alone leaves its intrinsic quality unchanged. For the verified route, the potential for improvement in Google is high with medium confidence because the condition changes the task. Repeating “without admin rights” in an incompatible procedure offers no expected gain. Test every step under a standard account. [Google ranking systems](https://developers.google.com/search/docs/ranking/ranking-systems-guide)
+Risk to readers is 3/3. Someone without administrator privileges gets stuck at the first step. A verified procedure for standard accounts would be much more relevant to this query. The original guide can still be an excellent resource for administrators. A standard-account guide could rank substantially higher in Google for this query, with medium confidence. Repeating “without admin rights” in an incompatible procedure offers no expected gain. Test every step under a standard account. [Google ranking systems](https://developers.google.com/search/docs/ranking/ranking-systems-guide)
 
 ## The correct edit can reduce visibility
 
@@ -33,9 +33,9 @@ Reader risk is 3/3. A verified non-admin route would substantially improve query
 
 **Example response**
 
-Correct the heading, table and description. Suggested wording — “Model R has a minimum operating temperature of −10 °C.” Compare every occurrence with the manual for this exact model.
+Correct the heading, table and body copy. Write “The minimum operating temperature for model R is −10 °C.” Check every mention against the manual for this exact model.
 
-Reader risk is 3/3. Document quality improves substantially. For “equipment rated for −30 °C,” query fit drops sharply and a loss of Google visibility has high potential with medium confidence. For “model R specifications,” the facts improve and the ranking direction remains unknown. The manual proves the limit. The forecast is an inference from [how Google evaluates relevance](https://www.google.com/search/howsearchworks/how-search-works/ranking-results/).
+Risk to readers is 3/3. The correction substantially improves page quality. The page becomes much less relevant to “equipment rated for −30 °C.” For that query, a substantial drop in Google rankings is plausible, with medium confidence. For “model R specifications,” the answer becomes more accurate. The effect on rankings for that query is unknown. The manual proves the limit. The forecast is an inference from [how Google evaluates relevance](https://www.google.com/search/howsearchworks/how-search-works/ranking-results/).
 
 ## Copy only
 

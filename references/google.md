@@ -2,67 +2,68 @@
 
 ## Writing and review
 
-- Identify the subject in the words people use. Put the distinguishing term naturally in the title, main heading and useful text when it helps. Preserve identifiers, conditions and relationships. Google describes both language understanding and passage ranking as ways of assessing relevance. Make each section understandable in context. [Search Essentials] · [Ranking systems]
-- Treat the displayed title and snippet as observations. Google can select several sources and show different snippets for different queries. Check the actual result before attributing a problem to metadata. Ignore meta keywords. [Title links] · [Snippets] · [Starter guide]
-- Look for reliable evidence, original contribution and a useful outcome. Explain who did the work and how when relevant. E-E-A-T provides a way to reason about trust. It gives no standalone score to optimize. For editorial reviews verify scope and supported language, including English and Russian. A ranked list should help readers choose without requiring a second click. [Helpful content] · [Reviews system] · [Review guidance]
-- Confirm mobile access to important text. Test content that requires user interaction. Compare structured data with the visible page. Assess manipulative intent, hidden text and low-value scaled production against the specific policy, including when automation is involved. [Mobile indexing] · [Structured data] · [Spam policies]
-- Use [Search Console] to check the selected URL, query, region and device. Keep AI appearances separate where reporting is available. Query fan-out may inspire research. It does not create an obligation to publish near-duplicate pages or artificially short chunks. [AI search guide] · [AI performance]
+- Identify the subject in the words people use. Where useful, include that wording naturally in the page title, main heading and body copy. Preserve identifiers, conditions and relationships. Google describes both language understanding and passage ranking as ways of assessing relevance. Make each section understandable in context. [Search Essentials] · [Ranking systems]
+- Check the title link and snippet in the actual search result. Google can generate a title link from several sources, including the HTML `<title>` and visible headings. It usually draws the snippet from page content and may use the meta description. Snippets can vary by query. Google ignores the keywords meta tag. [Title links] · [Snippets] · [Starter guide]
+- Check the evidence, what the page adds and whether readers can complete their task. Explain who did the work and how when relevant. Use experience, expertise, authoritativeness and trustworthiness (E-E-A-T) to assess credibility. Google describes E-E-A-T as a framework for understanding quality, with no single ranking factor or score to target. [Helpful content]
+- For reviews, verify that the reviews system covers the language and content type. It covers English and Russian, among other languages. It evaluates first-party, standalone content such as editorial reviews, comparisons and ranked lists. Customer reviews posted on product or service pages fall outside its scope. Give enough evidence in a ranked list for readers to choose without opening each full review. [Reviews system] · [Review guidance]
+- Check whether Google can access the main content on the mobile page. Google does not click or type to load content. Distinguish an expandable panel with preloaded text from content fetched only after a click. Compare structured data with visible content. Check hidden text, keyword stuffing and scaled content abuse against the relevant policy. [Mobile indexing] · [Structured data] · [Spam policies]
+- Use the [Search Console] performance report to compare pages, queries, countries and devices. Check the generative AI performance report separately when available. In query fan-out, a model runs related searches to gather information for an answer. These searches may suggest topics to investigate. Avoid creating near-duplicate pages or fragmenting content solely to appear in AI answers. [AI search guide] · [AI performance]
 
 ## Ranking estimates
 
-Use the [case definitions and scale](impact-assessment.md). Estimates apply to the stated change for the target query. H, M and L mean high, medium and low. The first value is potential, the second is confidence. 0 means no independent shift expected. A question mark means unknown. The linked sources support the reasoning. The ratings are editorial judgments.
+Use the [case definitions and scale](impact-assessment.md). Each estimate applies to one change for the target query. The first value describes the potential size of a change in organic rankings. The second describes confidence in that assessment. H, M and L mean high, medium and low. **0** means no independent change is expected. **?** means the effect is unknown. State the direction separately. The sources explain the reasoning behind these editorial estimates.
 
-| Case | Issue | Rank | Basis and limits |
+| Case | Scenario | Potential / confidence | Basis and limits |
 |---|---|:---:|---|
-| S01 | Buying intent | H/M | Matching a purchase task requires a suitable destination. Repeating “buy” cannot create one. [Relevance] |
+| S01 | Informational page for a purchase query | H/M | Shoppers need a page where they can order. Repeating “buy” cannot create one. [Relevance] |
 | S02 | Wrong answer type | H/M | Answer the question the visitor came to resolve. [Helpful content] |
-| S03 | Lost constraint | H/M | A changed constraint alters the intended meaning. [Ranking systems] |
+| S03 | Missing query constraint | H/M | A changed constraint alters the intended meaning. [Ranking systems] |
 | S04 | Ambiguous term | M/M | Resolve the intended sense in the first relevant answer. [Ranking systems] |
 | S05 | Missing decision step | H/M | Focus on what is essential for the task. [Helpful content] |
-| S06 | Duplicate URLs | ? | Check canonical selection and coverage. Ordinary duplication alone does not establish a penalty. [Canonical URLs] |
-| S07 | Symptom only | M/M | The historical example concerns terms expected in an answer. Verify the diagnosis independently. [Relevance] · [Court opinion §95] |
-| S08 | Missing model code | H/M | A discriminating code matters most to a lookup by that exact code. [Search Essentials] |
-| S09 | Equivalent synonym | L/L | Language understanding may already connect both wordings. [Ranking systems] |
-| S10 | Unrelated mentions | H/M | Make the relevant relationship clear. No universal word gap follows. [Ranking systems] |
-| S11 | Wrong limit | H/M | An accurate correction can lose unrelated impressions. [Relevance] |
-| S12 | List overpromises | M/L | Estimate concerns meaning. A change of list markup alone has no established benefit. [Helpful content] |
-| S13 | Wrong product in headings | H/M | The estimate assumes confusion about the actual subject, beyond a minor template error. [Search Essentials] |
-| S14 | Generic titles | M/L | The most visible effect may be a more distinctive search title. [Title links] |
-| S15 | Description only | ? | Confirm the snippet used this description before judging display impact. [Snippets] |
-| S16 | Detached condition | M/M | Passages help establish page relevance. No separate URL or position is implied for each section. [Ranking systems] |
-| S17 | Table units | M/L | The benefit comes from clearer meaning. There is no assumed table-tag bonus. [Helpful content] |
+| S06 | Duplicate pages | ? | Check which URL Google chose as canonical and which pages it indexed. Ordinary duplication alone does not establish a penalty. [Canonical URLs] |
+| S07 | Symptom without a way to identify the fault | M/M | The historical example concerns terms expected in an answer. Verify the diagnosis independently. [Relevance] · [Court opinion §95] |
+| S08 | Missing model number | H/M | A verified model number can distinguish similar variants when someone searches for that number. [Search Essentials] |
+| S09 | Clear synonym already in use | L/L | Language understanding may already connect both wordings. [Ranking systems] |
+| S10 | Unrelated mentions | H/M | Make the relevant relationship clear. There is no established ideal distance between the words. [Ranking systems] |
+| S11 | Incorrect specification or limit | H/M | Correcting a false claim can reduce impressions for queries the product no longer matches. [Relevance] |
+| S12 | Misleading list heading | M/L | The estimate applies to correcting what the heading promises. Changing the list markup alone has no established ranking benefit. [Helpful content] |
+| S13 | Wrong product in the title and heading | H/M | The estimate assumes confusion about the actual subject, beyond a minor template error. [Search Essentials] |
+| S14 | Generic page titles | M/L | The clearest change may be a more distinctive title link in search results. [Title links] |
+| S15 | Incorrect meta description | ? | Check whether Google used the meta description in the snippet for this query. [Snippets] |
+| S16 | Condition separated from the answer | M/M | Passages help establish page relevance. No separate URL or position is implied for each section. [Ranking systems] |
+| S17 | Table units | M/L | The benefit comes from clearer meaning. There is no established ranking benefit from a table tag alone. [Helpful content] |
 | S18 | Buried answer | M/L | Making the answer easier to find is useful. The effect of moving one paragraph remains uncertain. [Helpful content] |
-| S19 | Vague internal anchors | M/M | Meaningful internal links help people and Google understand the destination. [Crawlable links] |
-| S20 | Missing image description | ? | Assess image understanding and image search separately. [Google Images] |
+| S19 | Vague internal anchor text | M/M | Meaningful internal links help people and Google understand the destination. [Crawlable links] |
+| S20 | Missing alt text | ? | Assess image understanding and image search separately. [Google Images] |
 | S21 | Unreliable key claim | H/M | Trust matters particularly when mistakes can cause harm. Detection of this particular error is unknown. [Trust] |
 | S22 | Missing method | M/L | Show the method and provenance. A byline alone cannot support this estimate. [Trust] |
-| S23 | Misattribution | ? | Correct attribution for the reader. A ranking effect of name placement is unestablished. [Helpful content] |
-| S24 | Derivative article | M/M | A decision-changing contribution is useful. No fixed originality percentage follows. [Helpful content] |
-| S25 | Stale current answer | H/M | Freshness matters for queries that call for recent information. [Ranking systems] |
-| S26 | Confused dates | ? | Separate a displayed date correction from the currency of the underlying answer. [Publication dates] |
+| S23 | Misattribution | ? | Make it clear who made the statement. There is no established ranking benefit to positioning a name near a quote. [Helpful content] |
+| S24 | Derivative article | M/M | Add something that helps readers decide. Google gives no target percentage for originality. [Helpful content] |
+| S25 | Outdated information | H/M | Freshness matters for queries that call for recent information. [Ranking systems] |
+| S26 | Publication date confused with event date | ? | Correcting a date in search results and updating the facts on the page are separate changes. [Publication dates] |
 | S27 | Incomplete definition | M/L | Help the reader recognize the distinction. [Helpful content] |
-| S28 | Blocked tutorial | H/M | Missing steps can prevent the page fulfilling its purpose. [Helpful content] |
-| S29 | Variant mismatch | H/M | Make the purchasable variant identifiable. [Helpful content] |
+| S28 | Missing prerequisite or step | H/M | Missing steps can prevent readers from completing the task. [Helpful content] |
+| S29 | Wrong product variant | H/M | Make the purchasable variant identifiable. [Helpful content] |
 | S30 | Missing service terms | H/M | Confirm the conditions behind the offer. Copy cannot establish service capacity. [Helpful content] |
-| S31 | Unsupported ranking | H/M | Applies to qualifying standalone editorial reviews, including ranked lists. Exclude customer comments on product pages. [Reviews system] · [Review guidance] |
-| S32 | Wrong locale | H/M | Check that the intended audience receives the correct language and regional version. [Localized versions] |
+| S31 | Ranked product list without a rationale | H/M | This estimate applies to standalone editorial reviews, including ranked lists, in supported languages. Exclude third-party reviews on product or service pages. [Reviews system] · [Review guidance] |
+| S32 | Wrong language or market | H/M | Check that the intended audience receives the correct language and regional version. [Localized versions] |
 | S33 | Minor typo | L/L | A small improvement in polish. An incorrect model number is a different case. [Helpful content] |
 | S34 | Filler | L/L | Prioritize access to the useful answer over a word count target. [Helpful content] |
-| S35 | Keyword abuse | H/M | Assess the risk of loss or restrictions when the policy applies. Recovery is uncertain. [Spam policies] |
-| S36 | Scaled low-value pages | H/M | Check for scaled content abuse. Production method alone is insufficient. [Spam policies] |
-| S37 | Irrelevant listings | M/L | The benefit of ordering itself is an inference from usefulness. [Helpful content] |
-| S38 | Unusable category | ? | Restore a working path to relevant products. Check crawlable links separately. [Store structure] |
-| S39 | Missing crawler text | ? | Treat mobile content access as a high priority. Confirm rendering before predicting ranking. [Mobile indexing] |
-| S40 | Markup only | ? | A wrong field may affect a rich result even with accurate copy. [Structured data] |
-| S41 | Systematic generation error | H/M | Verify main text, generated metadata and source data across the affected set. [Generated content] |
+| S35 | Keyword stuffing or hidden text abuse | H/M | If the page violates the policy, assess the risk of a ranking drop or exclusion. Recovery is uncertain. [Spam policies] |
+| S36 | Low-value pages created at scale | H/M | Check the purpose and usefulness of the pages against Google’s scaled content abuse policy. The use of automation alone is insufficient evidence. [Spam policies] |
+| S37 | Matching products buried in the list | M/L | The estimate for reordering products is an inference from general guidance on usefulness. [Helpful content] |
+| S38 | Unavailable products or broken checkout | ? | Restore a working path to relevant products. Check crawlable links separately. [Store structure] |
+| S39 | Main content missing from the crawler’s view | ? | Check the rendered mobile page and indexing status before estimating any effect on rankings. [Mobile indexing] |
+| S40 | Outdated price in structured data | ? | An inaccurate price can affect a rich result even when the visible copy is correct. [Structured data] |
+| S41 | Recurring error in generated content | H/M | Verify main text, generated metadata and source data across the affected set. [Generated content] |
 | S42 | Meta keywords | 0/H | Google ignores the keywords meta tag. [Starter guide] |
-| S43 | Heading count or order | 0/H | No optimal heading count or ranking order is prescribed. Preserve useful navigation. [Starter guide] |
+| S43 | Heading count or order | 0/H | Google prescribes no ideal heading count and says heading order does not matter for Search. Keep a logical heading structure for readers and screen readers. [Starter guide] |
 | S44 | Word count | 0/H | There is no preferred word total. This assumes equivalent content. [Starter guide] |
-| S45 | Mechanical targeting | 0/L | A mechanical adjustment without a new answer is unlikely to help on its own. [Starter guide] |
-| S46 | Uniqueness score | 0/L | Assess the original contribution and retain precise terms. [Helpful content] |
+| S45 | Keyword changes that preserve meaning | 0/L | Rearranging keywords alone is unlikely to improve rankings when the answer is unchanged. [Starter guide] |
+| S46 | Rewording to raise an originality score | 0/L | Assess the original contribution and retain precise terms. [Helpful content] |
 | S47 | Necessary repetition or tabs | 0/L | Legitimate, user-accessible content can appear in tabs. Intent matters. [Spam policies] |
-| S48 | Redundant AI formatting | 0/L | Artificial fragmentation alone has no established advantage for organic position. [AI search guide] |
-| S49 | Cosmetic trust signals | ? | A trust label cannot establish real experience or verification. [Trust] |
+| S48 | Duplicate content added for AI search | 0/L | Artificial fragmentation alone has no established advantage for organic position. [AI search guide] |
+| S49 | Cosmetic signs of credibility | ? | A trust label cannot establish real experience or verification. [Trust] |
 
 [Relevance]: https://www.google.com/search/howsearchworks/how-search-works/ranking-results/
 [Helpful content]: https://developers.google.com/search/docs/fundamentals/creating-helpful-content

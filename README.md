@@ -6,7 +6,7 @@
 
 A shopper searches for a replacement filter by model number. If the page calls it “our standard filter,” adding the verified code can make the right product identifiable. If the code is already clear, repeating it five more times offers little reason to expect a ranking gain. **The starting problem determines the priority.**
 
-SEO Text Factors gives your agent **30 editorial rules** and **49 assessment cases**. Each case includes separate Google and Yandex estimates, confidence levels and links to the evidence behind the recommendation. Use one engine or compare both.
+SEO Text Factors gives your agent **30 editorial rules** and **49 assessment cases**. Each case links to the evidence behind the recommendation. Google and Yandex have separate estimates with confidence levels where the evidence supports a forecast. Focus on one search engine or compare both.
 
 ## What you get
 
@@ -23,15 +23,15 @@ Use it for articles, tutorials, editorial reviews, category pages, product listi
 
 ## How prioritization works
 
-A category promises washing machines up to 45 cm deep. Six models qualify, but all six appear below fourteen deeper machines. **Show the six matches first.** Put deeper alternatives in a separate section. Check that the filter includes a machine exactly 45 cm deep and excludes one measuring 45.1 cm.
+A category page lists washing machines under the heading “Up to 45 cm deep.” Six models qualify, but all six appear below fourteen deeper machines. **Show the six matches first.** Put deeper alternatives in a separate section. Check that the filter includes a machine exactly 45 cm deep and excludes one measuring 45.1 cm.
 
 | What changes | Assessment for this example |
 |---|---|
-| Reader risk before the fix | 2 out of 3. Finding a suitable product is difficult. |
-| Query fit | High improvement. The selection directly answers the depth constraint. |
-| Page quality | Medium improvement. The right products were already available. |
-| Google position | Possible improvement, medium potential, low confidence. Ordering is an inference from [general guidance on helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). |
-| Yandex position | Possible improvement, high potential, medium confidence. [Yandex describes this selection problem directly](https://yandex.ru/support/webmaster/ru/epos). |
+| Risk to readers before the fix | 2 out of 3. Finding a suitable product is difficult. |
+| Query relevance | Large improvement. Shoppers can immediately see the models that meet the depth limit. |
+| Page quality | Moderate improvement. The right products were already available. |
+| Google ranking | A moderate improvement is possible, with low confidence. The estimate for reordering products draws on [general guidance on helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content). |
+| Yandex ranking | A substantial improvement is possible, with medium confidence. [Yandex describes this selection problem directly](https://yandex.ru/support/webmaster/ru/epos). |
 
 The [assessment guide](references/impact-assessment.md) distinguishes **unknown impact** from **no expected change**. It also separates organic position from indexing, snippets, AI citations and clicks. Correcting a false promise can improve a page even when it loses traffic from unsuitable searches.
 
@@ -41,7 +41,7 @@ The research covered **17 topics**, from search intent and exact model numbers t
 
 [Explore all 17 topics, the search systems reviewed and the rules they informed](references/research-sources.md#research-coverage)
 
-The study screened **2,929 patent publications**, **605 official guidance documents** and **418 court PDFs**. It examined published evidence without testing live algorithms. The impact estimates reflect editorial judgment about specific changes.
+A full-text search screened **2,929 patent publications**, **605 official guidance documents** and **418 court PDFs**. The review did not test live algorithms or measure ranking gains. The impact estimates reflect editorial judgment about specific changes.
 
 ## Works with your agent
 
@@ -52,14 +52,14 @@ The package follows the [Agent Skills specification](https://agentskills.io/spec
 ### 1. Get the right file
 
 - Download [seo-text-factors.zip](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) from the [latest release](https://github.com/bogzak/seo-text-factors/releases/latest). For Claude on the web, keep the ZIP intact.
-- If you downloaded a whole repository using **Code → Download ZIP**, extract it and locate the folder containing `SKILL.md` and `references/`. Use that folder, named `seo-text-factors`. Ignore extra repository wrappers such as a branch name. For upload, compress just the skill folder so the ZIP opens to `seo-text-factors/SKILL.md`.
+- If you downloaded the whole repository using **Code → Download ZIP**, extract it and locate the folder containing `SKILL.md` and `references/`. Use that folder, named `seo-text-factors`. Ignore extra repository wrappers such as a branch name. For upload, compress just the skill folder so the ZIP opens to `seo-text-factors/SKILL.md`.
 - If your chat only accepts individual documents, download [seo-text-factors.md](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) or follow [manual use](#manual-use) below.
 
 ### 2. Choose one installation method
 
-**Local agents.** Extract the ZIP and copy the whole `seo-text-factors` folder into one parent directory from the table. Use the personal column for all your projects, or the project column for just one repository. Create missing parent folders. Keep `references/` and `examples/` beside `SKILL.md`. One shared installation is enough for tools using the same parent.
+**Local agents.** Extract the ZIP and copy the whole `seo-text-factors` folder into one of the directories below. Use the personal column for all your projects, or the project column for just one repository. Create missing parent folders. Keep `references/` and `examples/` beside `SKILL.md`. One shared installation is enough for tools using the same parent.
 
-| Agent | Personal parent | Project parent | How to start |
+| Agent | Personal installation directory | Project installation directory | How to start |
 |---|---|---|---|
 | [Codex](https://learn.chatgpt.com/docs/build-skills) | `~/.agents/skills/` | `.agents/skills/` | Type `$seo-text-factors` followed by the task |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `~/.claude/skills/` | `.claude/skills/` | Type `/seo-text-factors` followed by the task |
@@ -77,7 +77,7 @@ The package follows the [Agent Skills specification](https://agentskills.io/spec
 
 ### Manual use
 
-If your assistant lacks skill discovery, attach the standalone `seo-text-factors.md` document to the conversation and ask it to follow the included instructions. Alternatively, supply [SKILL.md](SKILL.md), [core rules](references/core-factors.md) and the selected [Google](references/google.md) or [Yandex](references/yandex.md) module. For an audit, include [impact assessment](references/impact-assessment.md). Add [language checks](references/language-specifics.md) for localized work. If attachments are unavailable, paste the relevant sections. This provides context for the current conversation only.
+If your assistant cannot load skills automatically, attach the standalone `seo-text-factors.md` document to the conversation and ask it to follow the included instructions. Alternatively, supply [SKILL.md](SKILL.md), [core rules](references/core-factors.md) and the selected [Google](references/google.md) or [Yandex](references/yandex.md) module. For an audit, include [impact assessment](references/impact-assessment.md). Add [language checks](references/language-specifics.md) for localized work. If attachments are unavailable, paste the relevant sections. This provides context for the current conversation only.
 
 ### 3. Verify and update
 
@@ -87,7 +87,7 @@ Start a fresh session if the host has not refreshed its skills. Select the skill
 
 Expect a correction that preserves “up to” and limits the claim to reading. The report should discuss only Google and should not claim to have checked live results. If the skill is missing, verify the folder depth, the exact uppercase filename `SKILL.md` and that the host allows custom skills. If the agent cannot find the ratings, check that `references/` was copied too.
 
-For updates, save any personal changes outside the discovery directory before replacing the installed folder. Avoid leftover copies with the same name. To uninstall, remove only that skill folder or disable the uploaded skill in the host.
+For updates, save any personal changes outside the discovery directory before replacing the installed folder. Avoid keeping multiple installed copies with the same name. To uninstall, remove only that skill folder or disable the uploaded skill in the host.
 
 ## Try it
 
@@ -97,13 +97,13 @@ Select the skill in your agent, then use an ordinary prompt with a brief, draft 
 
 > Write a Russian service page for Dubai. Target Google only. Use the attached rate card. Deliver just the Russian copy.
 
-> Review a Russian category for Moscow. Explain your recommendations in English, give replacement headings in Russian and estimate the impact separately for Google and Yandex.
+> Review a Russian-language category page for shoppers in Moscow. Explain your recommendations in English, give replacement headings in Russian and estimate the impact separately for Google and Yandex.
 
 For **copy only**, the skill keeps its assessment out of the publishable text. For a **brief**, it connects each requirement to an answer, evidence and acceptance check. For an **audit**, it explains the defect and suggests a concrete fix.
 
 ## Language and search engines
 
-Explicit instructions take priority. Next come the project's established channels. Otherwise, English content defaults to Google. Russian content defaults to both engines for Russia or an unspecified market, and Google for a known market outside Russia. Other languages default to Google. These are configurable choices for the task, with no assumption that language establishes a country.
+Explicit instructions take priority. Otherwise, use the search engines specified for the project. Otherwise, English content defaults to Google. Russian content defaults to both engines for Russia or an unspecified market, and Google for a known market outside Russia. Other languages default to Google. These are configurable choices for the task, with no assumption that language establishes a country.
 
 By default, the report follows the language of the conversation. Page copy and replacements follow the target content language. [Language and market examples](references/language-specifics.md) cover English and Russian.
 
@@ -112,7 +112,7 @@ By default, the report follows the language of the conversation. Page copy and r
 - [SKILL.md](SKILL.md) selects languages, markets, engines and output.
 - [Editorial rules](references/core-factors.md) cover the reader's task, terminology, evidence, page formats and delivery.
 - [Google](references/google.md) and [Yandex](references/yandex.md) each explain the 49 cases and link to their own sources. Use the case number to compare them.
-- [Research sources](references/research-sources.md) distinguish publisher guidance, assessor instructions, court records, patent examples and editorial interpretation.
+- [Research sources](references/research-sources.md) distinguish publisher guidance, quality rater guidelines, court records, patent examples and editorial interpretation.
 
 ## License
 
