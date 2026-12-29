@@ -14,6 +14,8 @@ The [skills CLI](https://github.com/vercel-labs/skills) installs the skill in th
 
 [Download the skill ZIP](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.zip) · [Get the single Markdown file](https://github.com/bogzak/seo-text-factors/releases/latest/download/seo-text-factors.md) · [Install](#download-and-install) · [Automatic activation](#automatic-activation) · [Try it](#try-it) · [Research](#research-behind-the-skill) · [MIT license](LICENSE)
 
+[Browse all SEO skills for Google and Yandex](https://github.com/bogzak/seo-skills)
+
 A shopper searches for a replacement filter by model number. If the page calls it “our standard filter,” adding the verified code can make the right product identifiable. If the code is already clear, repeating it five more times offers little reason to expect a ranking gain. **The starting problem determines the priority.**
 
 SEO Text Factors gives your agent **30 editorial rules** and **49 assessment cases**. Each case links to the evidence behind the recommendation. Google and Yandex have separate estimates with confidence levels where the evidence supports a forecast. Focus on one search engine or compare both.
